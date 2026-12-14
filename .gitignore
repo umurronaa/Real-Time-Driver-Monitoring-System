@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+models/
+recordings/
+tests_data/
+results/
+.DS_Store
+.venv/
+mth-project/
+*.zip
+*.mp4
+EOF
